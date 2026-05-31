@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ 
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lakshmanna K - Aspiring Java Full Stack Developer. B.Tech CSE Graduate skilled in Java, Spring Boot, React, MySQL and more." />
+  <meta name="keywords" content="Lakshmanna K, Java Developer, Full Stack Developer, Spring Boot, React, Portfolio" />
+  <meta name="author" content="Lakshmanna K" />
+  <title>Lakshmanna K | Java Full Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <!-- <link rel="stylesheet" href="style.css" /> -->
+</head>
+<body>
+
+  <!-- ====================================================
+       SCROLL PROGRESS BAR
+  ==================================================== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ====================================================
+       NAVIGATION BAR
+  ==================================================== -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">LK.</a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Menu (Mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Overlay behind mobile nav (click to close) -->
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+
+  <!-- ====================================================
+       SECTION 1: HERO / HOME
+  ==================================================== -->
+  <section id="home">
+    <!-- Background particle canvas -->
+    <canvas id="heroCanvas" style="position:absolute;inset:0;width:100%;height:100%;opacity:0.6;pointer-events:none;"></canvas>
+
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left: Text Content -->
+        <div class="hero-content">
+          <!-- Status badge -->
+          <div class="hero-tag">
+            <span class="dot"></span>
+            Open to Opportunities
+          </div>
+
+          <!-- Name -->
+          <h1 class="hero-name">
+            Hi, I'm <span class="highlight">Lakshmanna K</span>
+          </h1>
+
+          <!-- Animated Role -->
+          <p class="hero-role">
+            Aspiring <span class="typed-role" id="typedRole">Java Full Stack Developer</span>
+          </p>
+
+          <!-- Short Introduction -->
+          <p class="hero-desc">
+            A passionate B.Tech CSE graduate with hands-on experience in Java, Spring Boot,
+            React, and MySQL. I love building clean, efficient, and scalable web applications
+            that solve real-world problems.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-buttons">
+            <!-- GitHub Button -->
+            <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="btn-primary" id="heroGithubBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>View GitHub</span>
+            </a>
+
+            <!-- Contact Button -->
+            <a href="#contact" class="btn-secondary" id="heroContactBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Avatar Visual -->
+        <div class="hero-visual">
+          <div class="hero-avatar">
+            <!-- Rotating ring -->
+            <div class="avatar-ring"></div>
+
+            <!-- Center avatar icon -->
+            <div class="avatar-inner">💻</div>
+
+            <!-- Floating tech tags -->
+            <div class="floating-tag">☕ Java</div>
+            <div class="floating-tag">⚛️ React</div>
+            <div class="floating-tag">🍃 Spring Boot</div>
+            <div class="floating-tag">🗄️ MySQL</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================
+       SECTION 2: ABOUT ME
+  ==================================================== -->
+  <section id="about">
+    <div class="container">
+      <!-- Section Header -->
+      <span class="badge">About Me</span>
+      <h2 class="section-title">Who Am I?</h2>
+      <p class="section-subtitle">Get to know me — my <span>background</span>, <span>goals</span>, and <span>passion</span></p>
+
+      <div class="about-grid">
+
+        <!-- Left: Visual Card -->
+        <div class="about-image-wrap reveal">
+          <div class="about-card-visual">
+            <span class="about-avatar-icon">👨‍💻</span>
+            <h4 style="font-size:1.1rem;font-weight:700;margin-bottom:6px;">Lakshmanna K</h4>
+            <p style="font-size:0.85rem;color:var(--text-secondary);">Java Full Stack Developer</p>
+
+            <!-- Stats -->
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number">6+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">9+</span>
+                <span class="stat-label">Skills</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">1</span>
+                <span class="stat-label">Certification</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">∞</span>
+                <span class="stat-label">Curiosity</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Text Content -->
+        <div class="about-content reveal reveal-delay-2">
+          <h3>Passionate Developer &amp; <span>Lifelong Learner</span></h3>
+          <p>
+            I'm <strong style="color:var(--text-primary)">Lakshmanna K</strong>, a B.Tech Computer Science &amp; Engineering
+            graduate with a deep passion for building full-stack web applications. My journey in technology
+            started with curiosity and has evolved into a strong skill set spanning both backend and frontend
+            development.
+          </p>
+          <p>
+            I enjoy solving complex problems with clean, maintainable code. With a solid foundation in
+            <strong style="color:var(--primary-light)">Java</strong>,
+            <strong style="color:var(--primary-light)">Spring Boot</strong>, and
+            <strong style="color:var(--primary-light)">React</strong>, I strive to create applications
+            that are not only functional but also user-friendly and efficient.
+          </p>
+          <p>
+            I'm actively looking for opportunities to apply and grow my skills in a professional environment,
+            contribute to meaningful projects, and collaborate with talented teams.
+          </p>
+
+          <!-- Highlight Cards -->
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">🎓</span>
+              <div class="highlight-text">
+                <strong>Education</strong>
+                B.Tech in Computer Science &amp; Engineering
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🏅</span>
+              <div class="highlight-text">
+                <strong>Internship</strong>
+                Full Stack Java Internship — VedUpskilling
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">📍</span>
+              <div class="highlight-text">
+                <strong>Status</strong>
+                Open to work — Fresher / Entry-Level Roles
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">💡</span>
+              <div class="highlight-text">
+                <strong>Interests</strong>
+                Java Backend Development, Full Stack Development,
+                 Software Development, Database Management, Problem Solving & DSA, 
+                 Building Scalable Applications, Learning Emerging Technologies, Open Source Contribution
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================
+       SECTION 3: SKILLS
+  ==================================================== -->
+  <section id="skills">
+    <div class="container">
+      <!-- Section Header -->
+      <span class="badge">Technical Skills</span>
+      <h2 class="section-title">My Tech Stack</h2>
+      <p class="section-subtitle">Technologies I work with and <span>love</span></p>
+
+      <!-- Skills Categories Grid -->
+      <div class="skills-container">
+
+        <!-- Category 1: Backend Development -->
+        <div class="skills-category">
+          <h3 class="category-title">Backend Development</h3>
+          <div class="skills-grid">
+            <div class="skill-card" title="Backend Development">
+              <span class="skill-icon">⚙️</span>
+              <div class="skill-name">Backend Development</div>
+              <span class="skill-level">Strong</span>
+            </div>
+            <div class="skill-card" title="Java">
+              <span class="skill-icon">☕</span>
+              <div class="skill-name">Java</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="Object-Oriented Programming">
+              <span class="skill-icon">🧱</span>
+              <div class="skill-name">OOP</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="JDBC - Java Database Connectivity">
+              <span class="skill-icon">🔌</span>
+              <div class="skill-name">JDBC</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="Structured Query Language">
+              <span class="skill-icon">📊</span>
+              <div class="skill-name">SQL</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="MySQL Database">
+              <span class="skill-icon">🗄️</span>
+              <div class="skill-name">MySQL</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="Spring Boot">
+              <span class="skill-icon">🍃</span>
+              <div class="skill-name">Spring Boot</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="DSA">
+              <span class="skill-icon">🧩</span>
+              <div class="skill-name">DSA</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="Rest APIs">
+              <span class="skill-icon">🌐</span>
+              <div class="skill-name">Rest APIs</div>
+              <span class="skill-level">Beginner</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Frontend Development -->
+        <div class="skills-category">
+          <h3 class="category-title">Frontend Development</h3>
+          <div class="skills-grid">
+            <div class="skill-card" title="HTML5">
+              <span class="skill-icon">🌐</span>
+              <div class="skill-name">HTML</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="CSS3 &amp; Styling">
+              <span class="skill-icon">🎨</span>
+              <div class="skill-name">CSS</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="JavaScript">
+              <span class="skill-icon">⚡</span>
+              <div class="skill-name">JavaScript</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="React.js">
+              <span class="skill-icon">⚛️</span>
+              <div class="skill-name">React</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: Tools & IDEs -->
+        <div class="skills-category">
+          <h3 class="category-title">Tools &amp; IDEs</h3>
+          <div class="skills-grid">
+            <div class="skill-card" title="Git Version Control">
+              <span class="skill-icon">🌱</span>
+              <div class="skill-name">Git</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="GitHub Code Hosting">
+              <span class="skill-icon">🐙</span>
+              <div class="skill-name">GitHub</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="Eclipse IDE">
+              <span class="skill-icon">🪐</span>
+              <div class="skill-name">Eclipse IDE</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="Visual Studio Code">
+              <span class="skill-icon">💻</span>
+              <div class="skill-name">VS Code</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="MySQL Workbench">
+              <span class="skill-icon">🐬</span>
+              <div class="skill-name">MySQL Workbench</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="Apache Maven">
+              <span class="skill-icon">📦</span>
+              <div class="skill-name">Maven</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-card" title="Postman API Platform">
+              <span class="skill-icon">🚀</span>
+              <div class="skill-name">Postman</div>
+              <span class="skill-level">Intermediate</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================
+       SECTION 4: PROJECTS
+  ==================================================== -->
+  <section id="projects">
+    <div class="container">
+      <!-- Section Header -->
+      <span class="badge">Portfolio</span>
+      <h2 class="section-title">My Projects</h2>
+      <p class="section-subtitle">Things I've <span>built</span> and <span>worked on</span></p>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+
+        <!-- Project 1: Simple Calculator -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: rgba(108, 99, 255, 0.15);">🧮</div>
+            <div class="project-links">
+              <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="project-link" title="View on GitHub">
+                <!-- GitHub icon -->
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Simple Calculator</h3>
+            <p class="project-desc">
+              A fully functional calculator built with HTML, CSS, and JavaScript. Supports basic arithmetic
+              operations — addition, subtraction, multiplication, and division — with a clean responsive UI.
+            </p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-type"><span class="status-dot"></span> Frontend</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Hospital Management System -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: rgba(0, 208, 132, 0.15);">🏥</div>
+            <div class="project-links">
+              <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="project-link" title="View on GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Hospital Management System</h3>
+            <p class="project-desc">
+              A Java-based desktop application to manage hospital operations including patient registration,
+              doctor schedules, appointments, and medical records with database integration via JDBC and MySQL.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">JDBC</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">OOP</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-type"><span class="status-dot"></span> Java / Backend</span>
+          </div>
+        </div>
+
+        <!-- Project 3: Bank Management System -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: rgba(253, 121, 168, 0.15);">🏦</div>
+            <div class="project-links">
+              <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="project-link" title="View on GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Bank Management System</h3>
+            <p class="project-desc">
+              A secure banking application built with Java that handles account creation, deposits, withdrawals,
+              fund transfers, and transaction history. Uses JDBC for persistent data storage in MySQL.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">JDBC</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">OOP</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-type"><span class="status-dot"></span> Java / Backend</span>
+          </div>
+        </div>
+
+        <!-- Project 4: Movie Collection App -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: rgba(0, 210, 255, 0.15);">🎬</div>
+            <div class="project-links">
+              <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="project-link" title="View on GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Movie Collection App</h3>
+            <p class="project-desc">
+              A React-based web application for browsing and managing a personal movie collection. Features
+              movie search, filtering by genre, adding to watchlist, and a clean card-based UI layout.
+            </p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS</span>
+              <span class="tag">API</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-type"><span class="status-dot"></span> React / Frontend</span>
+          </div>
+        </div>
+
+        <!-- Project 5: Hotel Reservation System -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: rgba(253, 197, 60, 0.15);">🏨</div>
+            <div class="project-links">
+              <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="project-link" title="View on GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Hotel Reservation System</h3>
+            <p class="project-desc">
+              A full-featured Java application to manage hotel bookings including room availability,
+              check-in/check-out management, customer records, and billing — all stored in a MySQL database.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JDBC</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-type"><span class="status-dot"></span> Full Stack</span>
+          </div>
+        </div>
+
+        <!-- Project 6: CineFlix Clone -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon-wrap" style="background: rgba(232, 67, 50, 0.15);">🎥</div>
+            <div class="project-links">
+              <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="project-link" title="View on GitHub">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">CineFlix-Clone-Movie</h3>
+            <p class="project-desc">
+              A Netflix-inspired movie streaming platform clone built with React and CSS. Features hero
+              banners, movie carousels, category filtering, hover animations, and a responsive dark-themed UI.
+            </p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Responsive</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-type"><span class="status-dot"></span> React / Frontend</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================
+       SECTION 5: CERTIFICATIONS
+  ==================================================== -->
+  <section id="certifications">
+    <div class="container">
+      <!-- Section Header -->
+      <span class="badge">Credentials</span>
+      <h2 class="section-title">Certification</h2>
+      <p class="section-subtitle">Validated skills and <span>real-world training</span></p>
+
+      <!-- Certification Card -->
+      <div class="cert-container">
+        <div class="cert-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-inner">
+            <!-- Badge Icon -->
+            <div class="cert-badge-icon">🏅</div>
+
+            <!-- Certification Info -->
+            <div class="cert-info" style="flex:1;">
+              <h3>Full Stack Java Internship</h3>
+              <div class="cert-org">
+                <!-- Check icon -->
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                VedUpskilling
+              </div>
+              <p class="cert-desc">
+                Completed an intensive Full Stack Java internship covering core Java, OOP, JDBC, MySQL,
+                Spring Boot, HTML, CSS, JavaScript, and React. Gained hands-on experience building
+                real-world applications and understanding the complete software development lifecycle.
+              </p>
+
+              <!-- Meta Tags -->
+              <div class="cert-meta">
+                <div class="cert-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                  Full Stack Development
+                </div>
+                <div class="cert-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+                  </svg>
+                  Verified Completion
+                </div>
+                <div class="cert-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  </svg>
+                  Java + React + Spring Boot
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ====================================================
+       SECTION: RESUME
+  ==================================================== -->
+  <section id="resume">
+    <div class="container">
+      <!-- Section Header -->
+      <span class="badge">Resume</span>
+      <h2 class="section-title">My Resume</h2>
+      <p class="section-subtitle">Download or view my latest resume to learn more about my <span>skills</span>, <span>projects</span>, <span>education</span>, and <span>certifications</span>.</p>
+
+      <div class="resume-grid">
+        
+        <!-- Left: Action / Download Card -->
+        <div class="resume-card reveal">
+          <div class="resume-glow"></div>
+          <div class="resume-card-inner">
+            <div class="resume-icon-wrap">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+                <polyline points="10 9 9 9 8 9"/>
+              </svg>
+            </div>
+            
+            <h3>Lakshmanna_K_Resume.pdf</h3>
+            <p class="file-size">PDF Format • 240 KB</p>
+            
+            <div class="resume-actions">
+              <a href="./Lakshmanna_K_Resume.pdf" target="_blank" rel="noopener" class="btn-primary">
+                View Resume
+              </a>
+              
+              <a href="./Lakshmanna_K_Resume.pdf" download="Lakshmanna_K_Resume.pdf" class="btn-secondary">
+                Download Resume
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Right: Summary Card -->
+        <div class="resume-summary-card reveal reveal-delay-2">
+          <div class="summary-header">
+            <h3>Quick Summary</h3>
+            <span class="status-badge">Available Now</span>
+          </div>
+          
+          <div class="summary-body">
+            <!-- Name -->
+            <div class="summary-item">
+              <span class="summary-icon">👤</span>
+              <div class="summary-text">
+                <strong>Name</strong>
+                <span>Kuruva Lakshmanna</span>
+              </div>
+            </div>
+
+            <!-- Role -->
+            <div class="summary-item">
+              <span class="summary-icon">💼</span>
+              <div class="summary-text">
+                <strong>Role</strong>
+                <span>Java Developer (Fresher)</span>
+              </div>
+            </div>
+            
+            <!-- Education -->
+            <div class="summary-item">
+              <span class="summary-icon">🎓</span>
+              <div class="summary-text">
+                <strong>Education</strong>
+                <span>B.Tech CSE, Siddartha Institute of Science and Technology</span>
+              </div>
+            </div>
+            
+            <!-- Location -->
+            <div class="summary-item">
+              <span class="summary-icon">📍</span>
+              <div class="summary-text">
+                <strong>Location</strong>
+                <span>BTM Layout, Bangalore</span>
+              </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="summary-item">
+              <span class="summary-icon">☕</span>
+              <div class="summary-text">
+                <strong>Skills &amp; Tools</strong>
+                <span>Java, SQL, OOP, JDBC, MySQL, Spring Boot, HTML, CSS, JavaScript • Tools: Maven, Git</span>
+              </div>
+            </div>
+            
+            <!-- Projects -->
+            <div class="summary-item">
+              <span class="summary-icon">📂</span>
+              <div class="summary-text">
+                <strong>Key Projects</strong>
+                <span>Bank Management System, Hospital Management System, Hotel Reservation System, Movie Collection App</span>
+              </div>
+            </div>
+
+            <!-- Opportunities -->
+            <div class="summary-item">
+              <span class="summary-icon">🚀</span>
+              <div class="summary-text">
+                <strong>Career Goal</strong>
+                <span>Open to Java Developer / Software Developer opportunities</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================
+       SECTION 6: CONTACT
+  ==================================================== -->
+  <section id="contact">
+    <div class="container">
+      <!-- Section Header -->
+      <span class="badge">Get In Touch</span>
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-subtitle">Have an opportunity or just want to <span>say hello?</span></p>
+
+      <div class="contact-grid">
+
+        <!-- Left: Contact Info Links -->
+        <div class="contact-info reveal">
+          <h3>Let's Connect!</h3>
+          <p>
+            I'm currently open to new opportunities, internships, and full-time roles in
+            Java Full Stack Development. Feel free to reach out — I'd love to hear from you!
+          </p>
+
+          <div class="contact-links">
+
+            <!-- Email -->
+            <a href="mailto:kuruvalakshmanna4154@gmail.com" class="contact-link-item" id="emailLink">
+              <div class="contact-link-icon email">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fd79a8" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div class="contact-link-text">
+                <div class="contact-link-label">Email</div>
+                <div class="contact-link-value">kuruvalakshmanna4154@gmail.com</div>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="contact-link-item" id="githubLink">
+              <div class="contact-link-icon github">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#a29bfe">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </div>
+              <div class="contact-link-text">
+                <div class="contact-link-label">GitHub</div>
+                <div class="contact-link-value">github.com/KURUVALAKSHMANNA</div>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/lakshmanna-k" target="_blank" rel="noopener" class="contact-link-item" id="linkedinLink">
+              <div class="contact-link-icon linkedin">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#0077b5">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+                </svg>
+              </div>
+              <div class="contact-link-text">
+                <div class="contact-link-label">LinkedIn</div>
+                <div class="contact-link-value">Connect with me on LinkedIn</div>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);">
+                <polyline points="9 18 15 12 9 6"/>
+              </svg>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="contact-form-wrap reveal reveal-delay-2">
+          <h4 style="font-size:1rem;font-weight:700;margin-bottom:24px;color:var(--text-primary);">Send a Message</h4>
+
+          <form id="contactForm" novalidate>
+
+            <!-- Name Field -->
+            <div class="form-group">
+              <label class="form-label" for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                class="form-input"
+                placeholder="e.g. Ravi Kumar"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <!-- Email Field -->
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                class="form-input"
+                placeholder="e.g. ravi@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <!-- Message Field -->
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea
+                id="message"
+                class="form-textarea"
+                placeholder="Hi Lakshmanna, I'd like to discuss an opportunity..."
+                required
+              ></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="form-submit" id="submitBtn">
+              🚀 <span>Send Message</span>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================
+       FOOTER
+  ==================================================== -->
+  <footer>
+    <div class="container footer-inner">
+      <!-- Logo -->
+      <div class="footer-logo">LK.</div>
+
+      <!-- Copyright -->
+      <p class="footer-text">
+        Crafted with <span>❤️</span> by Lakshmanna K &mdash; &copy; <span id="footerYear"></span>
+      </p>
+
+      <!-- Social Links -->
+      <div class="footer-socials">
+        <a href="https://github.com/KURUVALAKSHMANNA" target="_blank" rel="noopener" class="footer-social-btn" title="GitHub" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+        <a href="mailto:kuruvalakshmanna4154@gmail.com" class="footer-social-btn" title="Email" aria-label="Email">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lakshmanna-k" target="_blank" rel="noopener" class="footer-social-btn" title="LinkedIn" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ====================================================
+       BACK TO TOP BUTTON
+  ==================================================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
