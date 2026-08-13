@@ -1,4 +1,4 @@
-🚀 Lakshmanna Portfolio Website
+#🚀 Lakshmanna Portfolio Website
 
 Welcome to my personal portfolio website! This portfolio showcases my skills, projects, certifications, and professional journey as a Software Developer and Java Full Stack Developer.
 
